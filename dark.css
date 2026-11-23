@@ -66,7 +66,7 @@ footer {
   margin-top: 20px;
 
   display: grid;
-  grid-template-columns: 300px 700px;
+  grid-template-columns: 340px 700px;
   gap: 0;
 
   color: var(--orange6);
@@ -314,8 +314,12 @@ h2 {
   text-align: center;
 }
 
+.sticky {
+  align-self: start;
+}
+
 .arr2 {
-  max-width: 300px;
+  max-width: 320px;
   margin-top: 5px;
   margin-bottom: 5px;
   margin-left: 0;
@@ -329,6 +333,9 @@ h2 {
   color: var(--orange6);
   text-decoration-color: var(--yellow5);
   background-color: var(--bloodyRed1);
+
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
 }
 
 html {
@@ -346,7 +353,6 @@ html {
 
   text-align: left;
 
-  position: sticky;
+  max-width: 340px;
   top: 20px;
-  align-self: start;
 }
